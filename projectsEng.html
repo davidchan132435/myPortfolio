@@ -41,15 +41,15 @@
         <div id="title" color="white"> My Projects </div>
 
         <div id="project1Container" class="projects">
-            <div id="image1Container" class="imageContainer">
+            <div id="image1Container" class="imageContainer" onclick="toProject(0)">
                 <div id="image1" class="image"></div>
             </div>
-            <div id="projectTitle1" class="projectTitle">Cheese Portfolio</div>
+            <div id="projectTitle1" class="projectTitle">Personal Portfolio</div>
             <div id="projectDesc1" class="projectDesc">A simple projects built by vanilla javascript, css and html. Credit: UI design inspired by thegr8bini</div>
             <div id="direct1" class="direct" >Visit</div>
         </div>
 
-        <div id="project2Container" class="projects" onclick="toProject(2)">
+        <div id="project2Container" class="projects" onclick="toProject(1)">
             <div id="image2Container" class="imageContainer">
                 <div id="image2" class="image"></div>
             </div>
@@ -58,21 +58,21 @@
             <div id="direct2" class="direct">Visit</div>
         </div>
 
-        <div id="project3Container" class="projects">
+        <div id="project3Container" class="projects" onclick="toProject(2)">
             <div id="image3Container" class="imageContainer">
                 <div id="image3" class="image"></div>
             </div>
-            <div id="projectTitle3" class="projectTitle">Inverse Matrix Symmetric Encryption</div>
-             <div id="projectDesc3" class="projectDesc">A modified version of the Hill cipher. Using padding and inverse matrices, this program enables user to encrypt a line of english sentence into Chinese-like characters, vice versa.</div>
+            <div id="projectTitle3" class="projectTitle">Autoregressive LSTM for Stock Price Prediction</div>
+             <div id="projectDesc3" class="projectDesc">A single-layer LSTM architecture used for HKEX dataset acquired from Stooq.com. Supporting multidimensional dataset, this model is scalable for a diversity of datasets. All mathematical formulae are hand-derived and documented in Github.</div>
             <div id="direct3" class="direct">Visit</div>
         </div>
 
-        <div id="project4Container" class="projects" onclick="toProject(4)">
+        <div id="project4Container" class="projects" onclick="toProject(3)">
             <div id="image4Container" class="imageContainer">
                 <div id="image4" class="image"></div>
             </div>
-            <div id="projectTitle4" class="projectTitle">Optipath: Dijkstra Algorithm Visualizer</div>
-             <div id="projectDesc4" class="projectDesc">A project built in preparation for my discrete mathematics final. Utilizing java swing, this project supports drag-and-drop feature to enhance interaction</div>
+            <div id="projectTitle4" class="projectTitle">SHA256 Visualizer</div>
+             <div id="projectDesc4" class="projectDesc">Used for encryption visualization, a program that can demonstrate the entire calculation process of SHA256 hashing algorithm. Credit: UI design inspired by manceraio.</div>
             <div id="direct4" class="direct">Visit</div>
         </div>
 
@@ -100,9 +100,9 @@
                     
                 </div>
                 <div id="otherPagesContainer" class="buttonFooter">
-                        <div id="projectContainer" class="container" onclick="redirect(1,2)">
-                            <div id="projectTitle" class="title" >Projects</div>
-                            <div id="projectSubTitle" class="subtitle">Explore projects</div>
+                        <div id="projectContainer" class="container" onclick="redirect(0,2)">
+                            <div id="projectTitle" class="title" >Home</div>
+                            <div id="projectSubTitle" class="subtitle">Return to home page</div>
                             <div id="arrowImgContainer">
                                 <div id="arrowImg" class="arrow"></div>
                             </div>

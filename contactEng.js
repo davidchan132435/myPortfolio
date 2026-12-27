@@ -171,14 +171,11 @@ window.onload = function() {
 
 
 function openApp(index){
-    if(index==0){
-        window.location.href = "https://web.whatsapp.com/";
-    }
     if(index==1){
         window.location.href = "https://www.instagram.com/ilovecheese_3131/";
     }
     if(index==2){
-        window.location.href = "https://github.com/Ilovecheese1234/";
+        window.location.href = "https://github.com/davidchan200605-dev";
     }
     if(index==3){
         window.location.href = "https://www.linkedin.com/in/chan-david-042994344/";

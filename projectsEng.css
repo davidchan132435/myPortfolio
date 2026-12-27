@@ -275,7 +275,7 @@ body>#mainContainer>.projects>.imageContainer> #image3{
     background-image: url("image/project3.jpeg");
 }
 body>#mainContainer>.projects>.imageContainer> #image4{
-    background-image: url("image/project4.jpg");
+    background-image: url("image/project4.jpeg");
 }
 body>#mainContainer>.projects:nth-child(2n)>.imageContainer{
     grid-area: 1 / 1 / span 3 / span 1;

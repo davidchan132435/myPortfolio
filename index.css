@@ -466,7 +466,7 @@ body>#topBar>#closeApp{
         background-blend-mode:overlay;
      }
      #myProject>.projectsMain>#project1PicContainer>#project1Pic{
-        background-image: url("image/project6.jpeg");
+        background-image: url("image/project4.jpeg");
      }
      #myProject>.projectsMain>#project2PicContainer>#project2Pic{
         background-image: url("image/project1.jpeg");
@@ -553,8 +553,8 @@ body>#topBar>#closeApp{
         width:3svw;
         height:3svw;
      }
-     body>#myProject>.projectsMain>.techContainer>#python>#pythonPic{
-        background-image: url("image/python.png");
+     body>#myProject>.projectsMain>.techContainer>#python>#CPic{
+        background-image: url("image/C.png");
         position:relative;
         background-size: contain;
         background-repeat: no-repeat;
@@ -1169,7 +1169,7 @@ body>#topBar>#closeApp{
     background-image: url("image/project3.jpeg");
 }
 #main>#projects>#scroll>.project>#projectImg4{
-    background-image: url("image/project4.jpg");
+    background-image: url("image/project4.jpeg");
 }
 #main>#projects>#scroll>.project>#projectImg5{
     background-image: url("image/project5.jpg");

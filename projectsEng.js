@@ -64,32 +64,32 @@ class Project{
 }
 
 var nameArr = [
-    ["Cheese Portfolio","Enterprise Network Architecture Simulation for Cinema Infrastructure","Inverse Matrix Symmetric Encryption","Optipath: Dijkstra Algorithm Visualizer"],
-    ["Path Seeker","SHA256 Visualizer","Simple Candy Crush","Comming Soon"]
+    ["Personal Portfolio","Enterprise Network Architecture Simulation for Cinema Infrastructure","Autoregressive LSTM for Stock Price Prediction","SHA256 Visualizer"],
+    ["OptiFinder: Maze Solver","Comming Soon","Comming Soon","Comming Soon"]
 ] 
 
 var descriptionArr = [
     ["A simple projects built by vanilla javascript, css and html. Credit: UI design inspired by thegr8bini",
         "A more complicated project used for mimicking internet architecture for an imaginary cinema. Built during highschool using Packet Tracer, it is my first attempt to dive deeper into network communication",
-    "A modified version of the Hill cipher. Using padding and inverse matrices, this program enables user to encrypt a line of english sentence into Chinese-like characters, vice versa.",
-    "A project built in preparation for my discrete mathematics final. Utilizing java swing, this project supports drag-and-drop feature to enhance interaction"
+    "A single-layer LSTM architecture used for HKEX dataset acquired from Stooq.com. Supporting multidimensional dataset, this model is scalable for a diversity of datasets. All mathematical formulae are hand-derived and documented in Github.",
+     "A program that can help visualize the calculation of SHA256 hashing. Credit: UI design inspired by manceraio."
     
     ],
      [ "A simple Java program that finds the shortest path between two points within a maze using BFS with customizable board size and barriers to enhance user experience",
-        "A program that can help visualize the calculation of SHA256 hashing. Credit: UI design inspired by manceraio.",
-        "Despite the game being simple, it still contains similar elements as the real game. For instance, finding and removing matches, gravity application, cascade matching. Also, users could also choose how the board is set up.",
-    "Comming Soon"
+        "Comming Soon",
+        "Comming Soon",
+        "Comming Soon"
     ]
 ]
 
 var imageArr = [
-    ["url(\"image/project1.jpeg\")","url(\"image/project2.jpg\")","url(\"image/project3.jpeg\")","url(\"image/project4.jpg\")"],
-    ["url(\"image/project5.jpg\")","url(\"image/project6.jpeg\")","url(\"image/project7.jpeg\")","url()"]
+    ["url(\"image/project1.jpeg\")","url(\"image/project2.jpg\")","url(\"image/project3.jpeg\")","url(\"image/project4.jpeg\")"],
+    ["url(\"image/project5.jpg\")","url()","url()","url()"]
 ]
 
 var linkArr = [
-    ["https://github.com/Ilovecheese1234/cheesePortfolio","https://github.com/Ilovecheese1234/Network-Architecture-Simulation","test.com","test.com"],
-    ["test.com","test.com","test.com","test.com"]
+    ["https://github.com/davidchan200605-dev/myPortfolio","https://github.com/davidchan200605-dev/Enterprise-Network-Architecture-Simulation-for-Cinema-Infrastructure","https://github.com/davidchan200605-dev/Autoregressive-Long-Short-Term-Memory-LSTM-for-Stock-Prediction","https://github.com/davidchan200605-dev/SHA256-Algorithm-Visualizer"],
+    ["https://github.com/davidchan200605-dev/OptiFinder-Maze-Solver","test.com","test.com","test.com"]
 ]
 
 var projectObjArr = []
@@ -167,6 +167,9 @@ function directEvent(e){
 
 direct.forEach((e,i)=>{
     directEvent(e)
+    e.addEventListener("mouseenter",()=>{
+        console.log(i);
+    })
     e.addEventListener("mouseup",()=>{
         window.location.href = projectObjArr[page[0]-1][i].link;
     })
@@ -221,7 +224,7 @@ function openApp(index){
         window.location.href = "https://www.instagram.com/ilovecheese_3131/";
     }
     if(index==2){
-        window.location.href = "https://github.com/Ilovecheese1234/";
+        window.location.href = "https://github.com/davidchan200605-dev";
     }
     if(index==3){
         window.location.href = "https://www.linkedin.com/in/chan-david-042994344/";
@@ -230,7 +233,6 @@ function openApp(index){
 
 function toProject(index){
     window.location.href = projectObjArr[page[0]-1][index].link
-    console.log(123)
 }
 
 function refreshPage(element,index,direction){
@@ -248,7 +250,7 @@ function appendNewPage(index,direction){
         var projectContainer = document.createElement("div");
         projectContainer.setAttribute("id",`project${index+1}Container`);
         projectContainer.setAttribute("class","projects");
-        projectContainer.setAttribute("onclick",`toProject(${index+1})`)
+        projectContainer.setAttribute("onclick",`toProject(${index})`)
         mainContainer.appendChild(projectContainer);
         if(direction==0){
             projectContainer.style.left = "100vw";
@@ -295,9 +297,9 @@ function appendNewPage(index,direction){
 
 function nextPageEventListener(){
     nextPage.addEventListener("mouseup",()=>{
-        page[0] += 1
-        if(page[0] == maxPage + 1){
-            page[0] = 1;
+        page[0] = (page[0] + 1) % (maxPage+1)
+        if(page[0] == 0){
+            page[0] = 1
         }
         nextPage.style.opacity = "1";
         nextPage.style.zIndex = "-1000";
@@ -322,9 +324,9 @@ function nextPageEventListener(){
 }
 function prevPageEventListener(){
     prevPage.addEventListener("mouseup",()=>{
-        page[0] -= 1
-        if(page[0]==0){
-            page = maxPage;
+        page[0] = (page[0] + maxPage - 1) % (maxPage+1)
+        if(page[0] == 0){
+            page[0] = 1
         }
         nextPage.style.opacity = "1";
         nextPage.style.zIndex = "1000";
